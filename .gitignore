@@ -1,0 +1,15 @@
+# Local secrets
+.env
+.env.*
+
+# Local conversation/session data
+/memory/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Next / Node
+node_modules/
+.next/
